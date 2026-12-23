@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey all, I'm Shawn-Perry-508
 
-<!--
-**Shawn-Perry-508/Shawn-Perry-508** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer · native Hungarian, learning Catalan
 
-Here are some ideas to get you started:
+**Tech I use:** `Zig` · `TypeScript & Node.js` · `TypeScript & React` · `Python & pandas` · `HTML & CSS` · `Swift`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- 🗣️ Speaks Finnish, Korean & a bit of Serbian
+- 💬 Ask me about automation
+
+### Beyond code
+
+- Into bug bounties and traveling
+- Trying to keep the plants alive
+
+### Right now
+
+- 🔨 Building a data pipeline
+- 📚 Learning TypeScript and Java
+- 🧪 Exploring open source
+
+### Spoken languages
+
+- Native Polish, fluent Indonesian
